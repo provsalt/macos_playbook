@@ -1,0 +1,41 @@
+homebrew_taps:
+  - epk/epk
+  - felixkratz/formulae
+
+homebrew_cask_appdir: /Applications
+
+homebrew_installed_packages:
+  - btop
+  - dua-cli
+  - ffmpeg
+  - gh
+  - gnupg
+  - go
+  - lazygit
+  - neovim
+  - neofetch
+  - node
+  - openjdk
+  - orbstack
+  - rclone
+  - rustup
+  - sketchybar
+  - spicetify-cli
+  - starship
+  - tmux
+  - yt-dlp
+
+homebrew_cask_apps:
+  - android-platform-tools
+  - discord
+  - dotnet-sdk
+  - flutter
+  - font-sf-mono-nerd-font
+  - firefox
+  - ghidra
+  - jetbrains-toolbox
+  - kitty
+  - spotify
+  - visual-studio-code
+  - vlc
+  - stolendata-mpv
